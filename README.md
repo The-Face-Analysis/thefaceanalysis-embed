@@ -45,7 +45,7 @@ export default function Page() {
 
 | `tool` | Widget | What it measures | Full tool |
 |---|---|---|---|
-| `face-shape` | Face shape | Which of seven face shapes a front photo reads as, from the width and length of forehead, cheekbones and jaw. | [/face-shape-detector](https://thefaceanalysis.com/face-shape-detector) |
+| `face-shape` | Face shape | Which of seven face shapes a front photo reads as, from the width and length of forehead, cheekbones and jaw. | [/face-shape](https://thefaceanalysis.com/face-shape) |
 | `eye-shape` | Eye shape | Eye shape (almond, round, hooded, upturned or downturned), eye spacing and canthal tilt from the eye landmarks. | [/eye-shape](https://thefaceanalysis.com/eye-shape) |
 | `canthal-tilt` | Canthal tilt | The angle of each eye's outer corner relative to the inner corner, in degrees, for each eye. | [/canthal-tilt](https://thefaceanalysis.com/canthal-tilt) |
 | `nose-shape` | Nose proportions | Nose width against the face, nose length against its width, and how it compares to the classic one-eye-width canon. | [/nose-shape](https://thefaceanalysis.com/nose-shape) |
